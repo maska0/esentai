@@ -1,0 +1,1163 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Archivo:wght@50;100;200;300;400;500;600;700&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+:root {
+    --seryi: #5E605D;
+    --orange: #EB641F;
+    --temnseryi: #35393A;
+    --temnbel: #D9D9D9;
+    --dark: #000000;
+    --svetser: #b1b1b1;
+}
+body {
+    background-color: var(--temnbel);
+}
+
+.container {
+    max-width: 9000px;
+    margin: 0 auto;
+    padding: 10px 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Шапка */
+
+.header {
+    background-color: var(--temnbel);
+    display: flex;
+    align-items: center;
+    padding: 20px  50px 0px 0;
+    justify-content: flex-end;
+    border-bottom: 1px solid #eaeaea;
+    gap: 20px ;
+}
+
+
+.logo-img {
+    width: 100%;
+    text-align: center;
+    background-color: var(--temnseryi); /* или другой цвет фона */
+}
+
+.logo-img img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.logo-img2 {
+    width: 100%;
+    text-align: center;
+    background-color: var(--temnseryi); /* или другой цвет фона */
+}
+
+.logo-img2 img {
+    width: 100%;
+    margin-top: 30px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.login-btn {
+    background-color: var(--svetser);
+    color: var(--temnseryi);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 20px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 1.5vw;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.3s ease;
+}
+
+
+.login-per {
+    background-color: var(--svetser);
+    color: var(--temnseryi);
+    border: none;
+    padding: 25px  80px;
+    border-radius: 20px 20px 0 0 ;
+    font-family: 'Inter', sans-serif;
+    font-weight: 1000;
+    font-size:  1.5vw;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.3s ease;
+}
+
+
+.login-btn:hover {
+    background-color: #818180;;
+}
+
+.login-per:hover {
+    background-color: #818180;;
+}
+
+.login-btn i {
+    font-size: 18px;
+}
+
+/* Основной контент */
+.main-content {
+    flex: 1;
+    background-color: var(--temnseryi);
+}
+
+.content-wrapper {
+    display: grid;
+    padding: 0 50px 30px 50px;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* главная */
+
+
+.left-column {
+    background-color: var(--temnseryi);
+    padding: 10px;
+}
+.contact-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 0px 10px;
+    height: 100%;
+}
+
+.contact-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size:  3.5vw;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eaeaea;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.contact2-info {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.info-item {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.info-item i {
+    color: #ffffff;
+    font-size: 3vw;
+    margin-top: 3px;
+    min-width: 24px;
+}
+
+.info-text {
+    flex: 1;
+}
+
+.info-text p {
+    margin-bottom: 5px;
+    font-size:  2.5vw;
+    color: #ffffff;
+}
+
+
+.info-text strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+
+
+
+.about-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size:  5vw;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+}
+
+.about-content {
+    font-size:  2.2vw;
+    color: #ffffff;
+    line-height: 1.7;
+    font-weight: 200;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+}
+
+.about-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Футер */
+.footer {
+    text-align: center;
+    padding: 10px ;
+    margin-top: 10px;
+    color: #000000;
+    font-size:  1.5vw;
+}
+
+
+
+
+/* сотрудники */
+.point {
+    margin-right: 10px;
+    display: inline-block; /* Чтобы можно было задать размеры */
+    width: 0.7vw;            /* Ширина точки */
+    height: 0.7vw;           /* Высота точки (равная ширине) */
+    background-color: rgb(255, 255, 255); /* Цвет точки */
+    border-radius: 50%;    /* Скругляем углы для круглой точки */
+    /* Или просто: */
+    /* background-color: black; */ /* Для квадратной точки */
+}
+.empl-card2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    background-color: var(--temnseryi);
+    gap: 5vw;
+    min-height: 180px;
+    padding-bottom: 50px;
+}
+.left-column2 {
+    background-color: var(--temnseryi);
+    padding: 100px 10px;
+}
+
+.empl-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    background-color: var(--seryi);
+    border-radius: 80px;
+    gap: 0px 10px;
+    height: 100%;
+    gap: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    min-height: 180px;
+    justify-items: start;
+    align-content: center;
+    align-items: center;
+}
+.empl-title {
+    font-family: 'Archivo', sans-serif;
+    font-size: 4vw;
+    font-weight: 100;
+    color: white;
+    text-align: end;
+    margin-bottom: 30px; /* уменьшил с 100px */
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--svetser);
+}
+
+.empl-card:hover {
+    transform: translateY(-5px);
+}
+
+.empl-img {
+    padding: 10px;     /* Только padding, нет размеров! */
+    width: 85%;       /* Автоматическая ширина */
+    height: 85%;      /* Автоматическая высота */
+    border-radius: 20%;
+}
+
+.empl-img img {
+    width: 100%;       /* 100% от auto = auto */
+    height: 100%;      /* 100% от auto = auto */
+    object-fit: hover; /* Опечатка! Должно быть cover */
+}
+
+
+
+.empl1-img {
+    padding: 10px;     /* Только padding, нет размеров! */
+    width: 90%;       /* Автоматическая ширина */
+    height: 90%;      /* Автоматическая высота */
+    border-radius: 20%;
+}
+
+.empl1-img img {
+    width: 100%;       /* 100% от auto = auto */
+    height: 100%;      /* 100% от auto = auto */
+    object-fit: hover; /* Опечатка! Должно быть cover */
+}
+/* Текстовая часть карточки */
+.empl-text {
+    flex: 1;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 35px;
+}
+
+.empl-text p {
+    margin: 0;
+    font-family: 'Archivo', sans-serif;
+    font-size: 2.5vw;
+    color: var(--temnbel);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.poisk{
+    padding: 30px;
+    background-color: var(--temnbel);
+    border-radius: 40px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+}
+
+.poisk-text{
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    font-size: 2vw;
+}
+
+.poisk:hover{
+    background-color: var(--svetser);
+  border: 1px solid transparent; /* Чтобы элемент имел размер границы */
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.4); /* Размытая тень-граница */
+}
+
+
+
+/* дни рождения */
+
+.dr{
+    margin-top: 30px;
+}
+
+.dr-card2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    background-color: var(--temnseryi);
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.dr-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--seryi);
+    border-radius: 100px;
+    padding: 10px;
+    height: 100%;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    min-height: 180px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dr-card:hover{
+    background-color: var(--temnseryi);
+  border: 1px solid transparent; /* Чтобы элемент имел размер границы */
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.4); /* Размытая тень-граница */
+}
+
+
+.dr3-card {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+    justify-content: end;
+}
+
+
+.dr2-card {
+    padding: 20px;
+    display: grid;
+    background-color: var(--seryi);
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 60px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    height: 90%;
+    width: 90%;
+    justify-items: start;
+    align-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dr2-card:hover{
+    background-color: var(--temnseryi);
+  border: 1px solid transparent; /* Чтобы элемент имел размер границы */
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.4); /* Размытая тень-граница */
+}
+
+
+.dr-title {
+    font-family: 'Archivo', sans-serif;
+    font-size: 3vw;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    width: 100%;
+}
+
+.dr1-title {
+    font-family: 'Archivo', sans-serif;
+    font-size: 4vw;
+    font-weight: 100;
+    color: white;
+    text-align: start;
+    margin-bottom: 50px;
+    margin-top: 80px;
+    width: 100%;
+}
+.dr-img {
+    width: 80%;       /* Фиксированная ширина */
+    height: 80%;      /* Фиксированная высота */
+    overflow: hidden;   /* Обрезаем края */
+    margin-bottom: 15px;
+}
+
+.dr-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* Заполняем контейнер */
+}
+.dr-text{
+    font-family: 'Archivo', sans-serif;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 2.5vw;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    color: #eaeaea;
+    margin-right: 15px;
+
+}
+.dr1-text{
+    font-family: 'Archivo', sans-serif;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 64px;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    color: #eaeaea;
+    margin-right: 15px;
+
+}
+
+.dr2-text{
+    font-family: 'Archivo', sans-serif;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 2vw;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    color: #eaeaea;
+
+}
+
+
+
+
+
+.dr4-card {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+
+
+.dr5-card {
+    display: grid;
+    background-color: var(--seryi);
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 40px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    height: 100%;
+    width: 100%;
+    justify-items: start;
+    align-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dr5-card:hover{
+    background-color: var(--temnseryi);
+  border: 1px solid transparent; /* Чтобы элемент имел размер границы */
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.4); /* Размытая тень-граница */
+}
+.empl2-img {
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    margin-left: 15px;
+    /* НЕТ overflow: hidden ! */
+}
+
+.empl2-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+/* курсы */
+
+
+.course-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    background-color: var(--temnseryi);
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.course2-card {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr); 
+    background-color: var(--temnseryi);
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.course-card2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--seryi);
+    border-radius: 100px;
+    padding: 40px 10px;
+    height: 100%;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    min-height: 180px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.course-card2:hover{
+    background-color: var(--temnseryi);
+  border: 1px solid transparent; /* Чтобы элемент имел размер границы */
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.4); /* Размытая тень-граница */
+}
+
+
+.course1-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--seryi);
+    border-radius: 100px;
+    padding: 40px 10px;
+    height: 100%;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    min-height: 180px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+.course1-card:hover{
+    background-color: var(--temnseryi);
+  border: 1px solid transparent; /* Чтобы элемент имел размер границы */
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.4); /* Размытая тень-граница */
+}
+
+
+
+.course-text{
+    font-family: 'Archivo', sans-serif;
+    font-size: 2vw;
+    padding: 30px 80px;
+    display: flex;
+    color: #eaeaea;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .content-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+
+    
+
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .left-column, .right-column {
+        padding: 20px;
+    }
+    
+    .logo-main {
+        font-size: 20px;
+    }
+    
+    .login-btn {
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-title, .about-title {
+        font-size: 18px;
+    }
+    
+    .info-text p, .about-content {
+        font-size: 15px;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .info-item i {
+        align-self: flex-start;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* регистрация */
+
+
+
+
+
+
+
+
+/* ========== СТРАНИЦА ВХОДА С ФОНОМ ========== */
+
+.login-container {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Фоновое изображение */
+.login-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.login-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.7);
+}
+
+
+
+/* Оверлей для карточки */
+.login-overlay {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 100px);
+    padding: 40px 100px;
+    z-index: 5;
+    justify-content: flex-end;
+}
+
+/* Карточка входа */
+.login-card {
+    background: var(--temnbel);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 70px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+
+.zaivka-card {
+    background: var(--temnbel);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    display: flex;
+    padding: 70px;
+    height: 100%;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: fadeInUp 0.6s ease-out;
+    flex-direction: column;
+    align-items: center;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-card-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.login-title {
+    font-family: 'Archivo', sans-serif;
+    font-size: 3.5vw;
+    font-weight: 200;
+    color: var(--temnseryi);
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+.zaivka-title {
+    font-family: 'Archivo', sans-serif;
+    font-size: 3vw;
+    font-weight: 100;
+    color: var(--temnseryi);
+    margin-bottom: 20px;
+    text-align: center; /* Центрирование текста */
+    width: 100%; /* Чтобы text-align сработал */
+}
+
+
+.login-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.2vw;
+    color: var(--seryi);
+    font-weight: 400;
+}
+
+/* Форма */
+.login-form {
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-label {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1vw;
+    font-weight: 600;
+    color: var(--temnseryi);
+    margin-bottom: 8px;
+    padding-left: 5px;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper i:first-child {
+    position: absolute;
+    left: 20px;
+    color: var(--seryi);
+    font-size: 1.1vw;
+    z-index: 1;
+}
+
+.input-wrapper .toggle-password {
+    position: absolute;
+    right: 20px;
+    color: var(--seryi);
+    font-size: 1.1vw;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.form-input {
+    width: 100%;
+    padding: 16px 20px 16px 50px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1vw;
+    color: var(--temnseryi);
+    background-color: white;
+    border: 2px solid var(--temnbel);
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 4px rgba(235, 100, 31, 0.15);
+}
+
+/* Кнопка входа */
+.login-submit-btn {
+    width: 100%;
+    padding: 17px;
+    background: linear-gradient(135deg, var(--orange), #ff7b42);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.3vw;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.login-submit-btn:hover {
+    background: linear-gradient(135deg, #d45a1a, #ff6b2b);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(235, 100, 31, 0.4);
+}
+
+.login-submit-btn:active {
+    transform: translateY(0);
+}
+
+
+
+.register-text {
+    display: flex;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1vw;
+    color: var(--seryi);
+    line-height: 1.6;
+    margin-bottom: 10px;
+    justify-content: center;
+}
+
+.register-link {
+    margin-left: 7px;
+    color: var(--orange);
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.forgot-password {
+    margin-top: 15px;
+}
+
+.forgot-password a {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9vw;
+    color: var(--seryi);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot-password a:hover {
+    color: var(--orange);
+    text-decoration: underline;
+}
+
+/* Футер для страницы входа */
+.login-footer {
+    position: relative;
+    z-index: 10;
+    background-color: rgba(255, 255, 255, 0.9);
+    margin-top: 20px;
+    border-radius: 15px 15px 0 0;
+    padding: 15px;
+    width: 100%;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+    .login-card {
+        max-width: 450px;
+        padding: 40px;
+    }
+    
+    .login-title {
+        font-size: 4vw;
+    }
+    
+    .login-subtitle {
+        font-size: 1.4vw;
+    }
+    
+    .form-label {
+        font-size: 1.3vw;
+    }
+    
+    .form-input {
+        font-size: 1.3vw;
+        padding: 15px 15px 15px 45px;
+    }
+    
+    .input-wrapper i:first-child,
+    .input-wrapper .toggle-password {
+        font-size: 1.3vw;
+    }
+    
+    .login-submit-btn {
+        font-size: 1.5vw;
+        padding: 16px;
+    }
+    
+    .register-text {
+        font-size: 1.2vw;
+    }
+    
+    .forgot-password a {
+        font-size: 1.1vw;
+    }
+}
+
+@media (max-width: 768px) {
+    
+    .login-overlay {
+        padding: 20px;
+        min-height: calc(100vh - 150px);
+    }
+    
+    .login-card {
+        padding: 30px 25px;
+        max-width: 400px;
+    }
+    
+    .login-title {
+        font-size: 32px;
+    }
+    
+    .login-subtitle {
+        font-size: 16px;
+    }
+    
+    .form-label {
+        font-size: 14px;
+    }
+    
+    .form-input {
+        font-size: 14px;
+        padding: 14px 14px 14px 45px;
+    }
+    
+    .input-wrapper i:first-child,
+    .input-wrapper .toggle-password {
+        font-size: 14px;
+    }
+    
+    .login-submit-btn {
+        font-size: 16px;
+        padding: 14px;
+    }
+    
+    .register-text {
+        font-size: 12px;
+    }
+    
+    .forgot-password a {
+        font-size: 11px;
+    }
+    
+    .login-footer {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 25px 20px;
+        border-radius: 20px;
+    }
+    
+    .login-title {
+        font-size: 28px;
+    }
+    
+    .login-subtitle {
+        font-size: 14px;
+    }
+    
+    .form-input {
+        padding: 12px 12px 12px 40px;
+    }
+    
+    .login-header .login-btn,
+    .login-header .login-per {
+        width: 100%;
+        max-width: 200px;
+    }
+}
+
+
+
+
+.poisk-empl{
+    margin: 60px 0 ;
+    padding: 20px;
+    background-color: var(--seryi);
+    display: flex;
+    border-radius: 30px;
+}
+
+.poisk-empl-img{
+    padding: 0 0 0 40px;
+    width: 360px;
+    height: 360px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+    /* НЕТ overflow: hidden ! */
+}
+
+.poisk-empl-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.poisk-empl-text{
+    font-family: 'Archivo', sans-serif;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 2.5vw;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    color: #eaeaea;
+
+}
